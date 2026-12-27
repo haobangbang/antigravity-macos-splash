@@ -29,7 +29,7 @@
 ## 快速安装与使用
 
 ```bash
-git clone <你的仓库地址>
+git clone https://github.com/haobangbang/antigravity-macos-splash.git
 cd antigravity-macos-splash
 chmod +x build_and_install.sh
 
